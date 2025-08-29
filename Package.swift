@@ -306,7 +306,8 @@ packageTargets.append(contentsOf: [
         cSettings: cSettings
     ),
     .systemLibrary(
-        name: "LibNative"
+        name: "LibNative",
+        path: "Source/LibNative"
     ),
     .target(
         name: "AwsCommonRuntimeKit",
